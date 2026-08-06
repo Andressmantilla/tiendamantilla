@@ -1,0 +1,110 @@
+body{
+    background: lightseagreen;
+    text-align: center;
+}
+
+header{
+    background: black;
+    color: aquamarine;
+    padding: 15px;
+    border-radius: 5px;
+    width: 70%;
+   
+    margin-inline: auto;
+}
+nav,a{
+    text-decoration: none;
+    padding: 15px;
+     width: 70%;
+    
+    background: black;
+    color: aquamarine;
+    border-radius: 5px;
+    margin-inline: auto;
+}
+
+#caja10{
+    border: solid white;
+    background: black;
+    color: aquamarine;
+    width: 70%;
+    padding: 60px;
+    border-radius: 5px;
+    margin-inline:auto;
+   align-items: center;
+   justify-content: center;
+}
+
+#caja1{
+   
+     background: black;
+    color: aquamarine;
+    width: 70%;
+    padding: 15px;
+    gap: 100px;
+    border-radius: 5px;
+    margin-inline:auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#caja2{
+   
+     background: black;
+    color: aquamarine;
+    width: 70%;
+    padding: 15px;
+    gap: 100px;
+    border-radius: 5px;
+    margin-inline:auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#caja3{
+   
+     background: black;
+    color: aquamarine;
+    width: 70%;
+    padding: 15px;
+    gap: 100px;
+    border-radius: 5px;
+    margin-inline:auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#caja4{
+    background: black;
+    color: aquamarine;
+    width: 90%;
+    padding: 25px;
+    border:3px dashed lightblue;
+    border-radius: 5px;
+    margin-inline:auto;
+}
+
+
+#caja6{
+   
+     background: black;
+    color: aquamarine;
+    width: 50%;
+    padding: 15px;
+    gap: 10px;
+    border-radius: 5px;
+    margin-inline:auto;
+   display: flex;
+  
+}
+
+img{
+    height: 200px;
+    width: 300px;
+    border:dotted lightblue;
+    padding: 10px;
+    border-radius: 50%;
+}

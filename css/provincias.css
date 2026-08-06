@@ -1,0 +1,123 @@
+body{
+    background: lightseagreen;
+    text-align: center;
+}
+
+header{
+    background: black;
+    color: aquamarine;
+    padding: 15px;
+    border-radius: 5px;
+    width: 70%;
+    
+    margin-inline: auto;
+}
+nav,a{
+    text-decoration: none;
+    padding: 15px;
+     width: 70%;
+    
+    background: black;
+    color: aquamarine;
+    border-radius: 5px;
+    margin-inline: auto;
+}
+#caja10{
+    border: solid white;
+    background: black;
+    color: aquamarine;
+    width: 70%;
+    padding: 60px;
+    border-radius: 5px;
+    margin-inline:auto;
+   align-items: center;
+   justify-content: center;
+}
+
+#caja1{
+    background: black;
+    color: aquamarine;
+    width: 70%;
+    
+    padding: 15px;
+   gap: 10%;
+    border-radius: 5px;
+    margin-inline:auto;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#caja4{
+   
+    background: black;
+    color: aquamarine;
+    padding: 15px;
+    border-radius: 5px;
+    margin-inline:auto;
+    text-align: start;
+}
+
+#caja7{
+    display: flex;
+      gap: 2%;
+}
+
+#caja8{
+    display: flex;
+      gap: 2%;
+}
+#caja9{
+    display: flex;
+      gap: 2%;
+}
+#caja11{
+    display: flex;
+      gap: 2%;
+}
+#caja12{
+    display: flex;
+      gap: 2%;
+}
+#caja13{
+    display: flex;
+      gap: 2%;
+}
+
+table{
+
+    width:60%;
+    margin:30px auto;
+    border:3px dashed lightblue;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+th{
+
+    background:rgb(31, 92, 97);
+    color:rgb(245, 244, 244);
+    font-size:25px;
+    padding:15px;
+    border: solid black 1px;
+
+}
+
+td{
+    padding:10px;
+
+    font-size:18px;
+     background:#18343a;
+    color:#fbf9f9;
+    text-align:center;
+ border: solid black 1px;
+}
+
+
+img{
+    height: 150px;
+    width: 150px;
+    border:3px dashed rgb(252, 249, 249);
+    padding: 2px;
+    border-radius: 50%;
+}
